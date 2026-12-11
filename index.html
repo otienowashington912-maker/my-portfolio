@@ -99,20 +99,23 @@
     <section id="contact">
         <h2>Contact Me</h2>
 
-        <form id="contactForm">
+        <form action="https://formsubmit.co/otienowashington912@gmail.com" method="POST">
 
-            <label for="name">Your Name</label>
-            <input type="text" id="name" required>
+    <input type="text" name="name"
+           placeholder="Your Name" required>
 
-            <label for="email">Your Email</label>
-            <input type="email" id="email" required>
+    <input type="email" name="email"
+           placeholder="Your Email" required>
 
-            <label for="message">Message</label>
-            <textarea id="message" required></textarea>
+    <textarea name="message"
+              placeholder="Your Message" required></textarea>
 
-            <button type="submit">Send Message</button>
+    <input type="hidden" name="_subject"
+           value="New Portfolio Contact Message">
 
-        </form>
+    <button type="submit">Send Message</button>
+
+</form>
 
         <p>Email: otienowashington912@gmail.com</p>
         <p>GitHub: otienowashington912-maker</p>

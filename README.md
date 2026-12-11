@@ -29,11 +29,11 @@ Features
 
 Live Website
 
-"Visit My Portfolio" https://otienowashington912-maker.github.io
+"Visit My Portfolio" (https://otienowashington912-maker.github.io/my-portfolio/)
 
 GitHub Profile
 
-"View My GitHub Profile" https://github.com/otienowashington912-maker
+"View My GitHub Profile" (https://github.com/otienowashington912-maker)
 
 ---
 

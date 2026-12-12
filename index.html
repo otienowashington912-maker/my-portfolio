@@ -3,129 +3,292 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Portfolio</title>
+
+    <meta name="description" content="Washington Otieno - Computer Security and Forensics student, exploring cybersecurity, programming and web development.">
+
+    <title>Washington Otieno | Technology Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
 
-   
+    
     <header>
-        <nav>
-            <h2>My Portfolio</h2>
+        <nav class="navbar">
+            <a href="#home" class="logo">WASHINGTON<span>.</span></a>
 
-            <ul>
+            <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-
-
         </nav>
     </header>
 
+
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <div class="hero-text">
+
+                <span class="welcome">WELCOME TO MY PORTFOLIO</span>
+
+                <h1>Hello, I'm <span>Otieno Washington</span></h1>
+
+                <h2>Computer Security & Forensics Student</h2>
+
+                <p>
+                    I am a technology enthusiast passionate about
+                    cybersecurity, computer systems, programming
+                    and web development. I enjoy learning new
+                    technologies and building solutions through code.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">
+                        Explore My Work
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Contact Me
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="hero-image">
+                <img src="images/profile.jpeg"
+                     alt="Portrait of Otieno Washington"
+                     class="profile-picture">
+            </div>
+
+        </div>
+
+    </section>
+
+
     
-    <section id="home">
+    <section id="about" class="section">
 
-    <div class="home-content">
+        <div class="section-heading">
+            <span>GET TO KNOW ME</span>
+            <h2>About Me</h2>
+        </div>
 
-        <div class="home-text">
-            <h1>Hello, I'm Otieno Washington </h1>
-
-            <h3>Computer Security and Forensics Student</h3>
+        <div class="about-content">
 
             <p>
-                Welcome to my personal portfolio.
-                I am a student interested in technology,
-                programming, web development, cyberserity and digital forensics.
+                My name is Otieno Washington. I am a university
+                student pursuing Computer Security and Forensics
+                at Jaramogi Oginga Odinga University of Science
+                and Technology (JOOUST).
+
+                I have a strong interest in cybersecurity,
+                digital forensics, software development and
+                computer technology.
+
+                My goal is to develop practical technical skills,
+                work on meaningful projects and continue growing
+                as a technology professional.
             </p>
 
-            <a href="#about">Learn More About Me</a>
         </div>
 
-        <div class="home-image">
-            <img src="images/profile.jpeg"
-                 alt="My profile photograph"
-                 class="profile-picture">
+
+        <div class="education-card">
+            <h3>Education</h3>
+
+            <h4>Jaramogi Oginga Odinga University of Science and Technology</h4>
+
+            <p>Programme: Computer Security and Forensics</p>
+
+            <p>Institution: JOOUST</p>
         </div>
 
-    </div>
+    </section>
 
-</section>
 
     
-    <section id="about">
-        <h2>About Me</h2>
+    <section id="skills" class="section">
 
-        <p>
-            I am a university student studying
-            Computer Security and Forensics.
-            I am interested in computer systems,
-            cybersecurity and digital fprenscis and software development.
+        <div class="section-heading">
+            <span>WHAT I AM LEARNING</span>
+            <h2>My Skills & Technologies</h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Building the structure of websites.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Designing and styling web pages.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Learning interactive web development.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Learning programming and software development.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Cybersecurity</h3>
+                <p>Exploring computer security principles.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Digital Forensics</h3>
+                <p>Studying digital evidence and investigation.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    
+    <section id="projects" class="section">
+
+        <div class="section-heading">
+            <span>MY WORK</span>
+            <h2>Featured Projects</h2>
+        </div>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+
+                <div class="project-icon">01</div>
+
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                    A personal website developed using HTML,
+                    CSS and JavaScript to showcase my education,
+                    technical interests and projects.
+                </p>
+
+                <span class="project-tech">HTML • CSS • JavaScript</span>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-icon">02</div>
+
+                <h3>University Academic Projects</h3>
+
+                <p>
+                    Academic projects focused on computer systems,
+                    software development, system design and
+                    computer security.
+                </p>
+
+                <span class="project-tech">System Design • Programming</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    
+    <section id="contact" class="section">
+
+        <div class="section-heading">
+            <span>LET'S CONNECT</span>
+            <h2>Contact Me</h2>
+        </div>
+
+        <p class="contact-description">
+            Have a question or want to discuss technology?
+            Send me a message using the form below.
         </p>
 
-        <h3>Education</h3>
-        <p>Jaramogi Oginga Odinga University of Science and Technology</p>
+        <form class="contact-form"
+              action="https://formsubmit.co/otienowashington912@gmail.com"
+              method="POST">
 
-        <h3>My Skills</h3>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Computer Security</li>
-            <li>Web Development</li>
-        </ul>
-    </section>
+            <input type="text"
+                   name="name"
+                   placeholder="Your Name"
+                   required>
+
+            <input type="email"
+                   name="email"
+                   placeholder="Your Email"
+                   required>
+
+            <textarea name="message"
+                      placeholder="Write your message..."
+                      rows="6"
+                      required></textarea>
+
+            <input type="hidden"
+                   name="_subject"
+                   value="New Message From My Portfolio">
+
+            <button type="submit" class="btn primary-btn">
+                Send Message
+            </button>
+
+        </form>
+
+
+        <div class="social-links">
 
     
-    <section id="projects">
-        <h2>My Projects</h2>
+    <a href="mailto:otienowashington912@gmail.com"
+       title="Email Me"
+       aria-label="Email">
+        <i class="fas fa-envelope"></i>
+    </a>
 
-        <div class="project">
-            <h3>Personal Portfolio Website</h3>
-            <p>A website introducing my education and skills.</p>
-        </div>
+    
+    <a href="https://github.com/otienowashington912-maker"
+       target="_blank"
+       rel="noopener noreferrer"
+       title="GitHub"
+       aria-label="GitHub">
+        <i class="fab fa-github"></i>
+    </a>
 
-        <div class="project">
-            <h3>University Group Project</h3>
-            <p>A project developed as part of my university studies.</p>
-            <a href="https://github.com/your-username/your-project"
-               target="_blank">View Group Project</a>
-        </div>
+    
+    <a href="https://www.linkedin.com/in/washington-otieno-947029389"
+       target="_blank"
+       rel="noopener noreferrer"
+       title="LinkedIn"
+       aria-label="LinkedIn">
+        <i class="fab fa-linkedin"></i>
+    </a>
+
+</div>
     </section>
 
-   
-    <section id="contact">
-        <h2>Contact Me</h2>
 
-        <form action="https://formsubmit.co/otienowashington912@gmail.com" method="POST">
-
-    <input type="text" name="name"
-           placeholder="Your Name" required>
-
-    <input type="email" name="email"
-           placeholder="Your Email" required>
-
-    <textarea name="message"
-              placeholder="Your Message" required></textarea>
-
-    <input type="hidden" name="_subject"
-           value="New Portfolio Contact Message">
-
-    <button type="submit">Send Message</button>
-
-</form>
-
-        <p>Email: otienowashington912@gmail.com</p>
-        <p>GitHub: otienowashington912-maker</p>
-        <p>LinkedIn: Washington Otieno</p>
-
-    </section>
-
+    
     <footer>
-        <p>Copyright © 2026 My Portfolio</p>
+        <p>© 2026 Otieno Washington. All Rights Reserved.</p>
+        <p>Designed and developed by Washington.</p>
     </footer>
+
 
     <script src="script.js"></script>
 
